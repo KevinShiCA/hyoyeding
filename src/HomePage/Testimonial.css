@@ -1,0 +1,57 @@
+.testimonial-wrapper {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 6rem;
+}
+
+.testimonial-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.4rem;
+}
+
+.testimonial-title {
+  font-size: 3.4rem;
+  margin: 0;
+}
+
+.testimonial-bride {
+  font-size: 1.6rem;
+  margin: 0;
+  color: #616161;
+  margin-bottom: 1.6rem;
+}
+
+.testimonial-paragraph-wrapper {
+  display: flex;
+  flex-direction: row;
+  gap: 1.2rem;
+  margin-bottom: 2.4rem;
+}
+
+.testimonial-quote-wrapper {
+  transform: scaleX(-1);
+}
+
+.testimonial-paragraph {
+  font-size: 1.2rem;
+  margin: 0;
+  margin-top: 1.2rem;
+  line-height: 2rem;
+}
+
+.testimonial-image {
+  padding: 3.6rem;
+  background-color: #eeeeee;
+  border-radius: 0.4rem;
+  height: 44rem;
+  width: 28rem;
+}
+
+.testimonial-image-horizontal {
+  height: 28rem;
+  width: 36rem;
+}

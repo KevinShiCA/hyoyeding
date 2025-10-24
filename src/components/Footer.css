@@ -1,0 +1,72 @@
+:root {
+  --footer-accent: #e4a6a1; /* your CTA blush color */
+}
+
+.footer {
+  margin-top: 4rem;
+  background-color: var(--color-primary);
+  color: var(--color-text);
+  padding: 4rem;
+  text-align: center;
+}
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2rem;
+  align-items: flex-start;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.footer-logo {
+  font-family: "Beau Rivage", serif;
+  font-size: 2.4rem;
+  margin: 0;
+  color: var(--footer-text);
+}
+
+.footer-tagline {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+.footer-nav {
+  /* flex: 1 1 300px; */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.4rem;
+}
+
+.footer-link {
+  color: var(--footer-text);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-link:hover {
+  color: var(--footer-accent);
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(0, 0, 0, 0.05);
+  margin-top: 4rem;
+  padding-top: 4rem;
+  font-size: 0.85rem;
+  opacity: 0.7;
+}
+
+.footer-link-group-title {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0;
+  margin-bottom: 0.4rem;
+}
+
+.footer-link-with-icon {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}

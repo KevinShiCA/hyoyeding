@@ -1,0 +1,75 @@
+.header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 10rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+  transition: background-color 0.3s, backdrop-filter 0.3s;
+  background-color: transparent;
+}
+
+.header-scrolled {
+  position: fixed;
+  background-color: rgba(
+    255,
+    255,
+    255,
+    0.9
+  ); /* solid background when scrolled */
+  backdrop-filter: blur(5px); /* optional glass effect */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.nav {
+  display: flex;
+  gap: 4rem;
+  align-items: center;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #222222;
+  font-weight: 400;
+  transition: color 0.3s;
+}
+
+.header-scrolled .nav-link {
+  color: var(--color-text);
+}
+
+.nav-link-primary {
+  width: 12rem;
+  font-size: 2.4rem;
+  font-family: "Beau Rivage", cursive;
+  text-align: center;
+}
+
+.header-scrolled .nav-link-primary {
+  font-size: 1.6rem;
+}
+
+.header-scrolled {
+  height: 6rem;
+  opacity: 0;
+  transition: opacity 0.5s ease-in-out;
+  z-index: -100;
+}
+
+.header-scrolled.visible {
+  z-index: 100;
+  opacity: 1;
+}
+
+.nav-link:hover {
+  color: var(--color-primary);
+}
+
+.nav-link-selected {
+  color: #ebbe92;
+  font-weight: 500;
+  border-bottom: 2px solid #ebbe92;
+}

@@ -1,0 +1,96 @@
+.services-page {
+  max-width: 70rem;
+  margin: 4rem auto;
+  margin-top: 10rem;
+}
+
+.services-header {
+  margin-bottom: 3rem;
+}
+
+.services-header h1 {
+  font-size: 2.4rem;
+  margin-bottom: 2rem;
+}
+
+.services-intro {
+  font-size: 1.05rem;
+}
+
+.service-section {
+  margin-bottom: 2.5rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.service-section:last-of-type {
+  border-bottom: none;
+  padding-bottom: 4rem;
+}
+
+.service-section h2 {
+  font-size: 2.4rem;
+  margin-bottom: 0.75rem;
+}
+
+.service-section h3 {
+  font-size: 1.4rem;
+  margin-bottom: 0.75rem;
+}
+
+.service-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.service-section li {
+  margin: 2.4rem 0;
+  font-size: 1.4rem;
+}
+
+.fees-list li {
+  margin: 0.8rem 0;
+  font-size: 1rem;
+}
+
+.service-note {
+  font-size: 1rem;
+  color: #7a7a7a;
+}
+
+.services-group-wrapper {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 6rem;
+}
+
+.services-image-pair {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.2rem;
+}
+
+.services-image-pair img {
+  object-fit: cover;
+  width: 18rem;
+  border-radius: 0.4rem;
+}
+
+.services-image-pair img:nth-of-type(odd) {
+  margin-top: 1.6rem;
+}
+
+.services-images {
+  display: flex;
+  flex-direction: column;
+}
+
+.wedding-morning-3 {
+  filter: contrast(1) saturate(1.1);
+}
+
+.wedding-morning-4 {
+  filter: contrast(1.1) saturate(1.1);
+}
